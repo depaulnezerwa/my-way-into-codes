@@ -1,0 +1,119 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(19, 49, 19);
+    position: fixed;
+    top: 0;
+    left: 0;
+    align-items: center;
+    width: 100%;
+    height: 10vh;
+    box-sizing: border-box;
+    
+
+}
+h1 {
+    color: whitesmoke;
+    text-align: center;
+    font-size: clamp(1rem, 4vw, 3rem);
+    
+}
+body{
+    background-color: rgb(225, 220, 191);
+    color: rgb(4, 4, 44);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#logo {
+    height: 100%;
+    max-height: 70px;
+    background-color: rgb(21, 76, 2);
+    width: 100px;
+    aspect-ratio: 35/12;
+}
+nav {
+    width: 50%;
+    max-width: 300px;
+    height: 50px;
+}
+nav > ul{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+}
+nav > ul > li{
+    color: rgb(234, 244, 91);
+    list-style: none;
+
+}
+li a {
+    text-decoration: none;
+    color: inherit;
+}
+
+nav > ul > li > a:hover{
+    background-color: #bcd;
+    text-decoration: line;
+    cursor: pointer;
+}
+h2 {
+    color: rgb(4, 4, 44);
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    flex-grow: 1;
+    margin-top: 40px;
+    max-width: 350px;
+    text-wrap: wrap;
+    flex-wrap: wrap;
+}
+#info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px
+}
+
+#date {
+    width: 205px;
+}
+#email {
+    width: 250px;
+}
+#name {
+    width: 250px;
+}
+#info input {
+    border-radius: 8px;
+    min-height: 20px;
+    border: 0;
+}
+#info input:hover {
+    color: grey;
+    border: 2px solid black;
+}
+
+fieldset {
+    border: 0;
+}
+label {
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.submit {
+    width: 200px;
+    background-color: rgb(19, 49, 19); 
+    color: whitesmoke;
+    border-radius: 4px;
+    min-height: 10px;
+}
+
+
+
